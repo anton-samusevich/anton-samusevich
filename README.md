@@ -2,7 +2,7 @@
   <img src="bearplays.gif" width="200"/>
   <h2>Hi there!</h2>
   <h3>
-    I’m a Junior Developer from Minsk
+    I’m Developer from Minsk
     <img src="happy.gif" width="30"/><br><br>
     <a href="https://t.me/anthony_storm">
     <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
