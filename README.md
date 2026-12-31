@@ -4,17 +4,16 @@
   <h3>
     I’m Developer from Minsk
     <img src="happy.gif" width="30"/><br><br>
-    <a href="https://t.me/anton_samusevich">
+  </h3>
+  <a href="https://t.me/anton_samusevich">
     <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://www.linkedin.com/in/anton-samusevich/">
+  <a href="https://www.linkedin.com/in/anton-samusevich/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.facebook.com/anton.samusevich/">
     <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
-  
-  </h3>
 </div>
 
 <div id="info">
