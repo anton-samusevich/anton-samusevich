@@ -4,15 +4,16 @@
   <h3>
     I’m Developer from Minsk
     <img src="happy.gif" width="30"/><br><br>
-    <a href="https://t.me/anthony_storm">
+    <a href="https://t.me/anton_samusevich">
     <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://www.youtube.com/channel/UCH5mkAcUzGwpYrWGN7peKZQ">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube"/>
-  </a>
-  <a href="https://www.linkedin.com/in/anton-samusevich-6186a4338/">
+  <a href="https://www.linkedin.com/in/anton-samusevich/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="https://www.facebook.com/anton.samusevich/">
+    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
+  
   </h3>
 </div>
 
@@ -45,7 +46,7 @@
 
 <div id="stats">
   <h2>:chart_with_upwards_trend: My stats</h2>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AntonSamusevich&theme=vue"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AntonSamusevich&theme=vue" width="348"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=AntonSamusevich&theme=vue" width="348"/>
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anton-samusevich&theme=vue"/>
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anton-samusevich&theme=vue" width="348"/>
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=anton-samusevich&theme=vue" width="348"/>
 </div>
